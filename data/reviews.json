@@ -1,0 +1,62 @@
+[
+  {
+    "id": "rev-001",
+    "name": "Shradha Ladani",
+    "avatar": "/images/pic-1.jpg",
+    "rating": 5,
+    "date": "2026-03-15",
+    "text": "Absolutely amazing food! The Special Thali was a complete feast — every dish was perfectly spiced. The delivery was super quick too. Will definitely order again!",
+    "dish": "Special Thali",
+    "verified": true
+  },
+  {
+    "id": "rev-002",
+    "name": "Yash Sharma",
+    "avatar": "/images/pic-2 (1).jpg",
+    "rating": 4,
+    "date": "2026-03-20",
+    "text": "Great flavors and generous portions. The Biryani was aromatic and the raita was fresh. Only wish the delivery packaging was a bit sturdier. Otherwise, 10/10!",
+    "dish": "Biryani",
+    "verified": true
+  },
+  {
+    "id": "rev-003",
+    "name": "Parva Shukla",
+    "avatar": "/images/pic-3.jpg",
+    "rating": 5,
+    "date": "2026-04-01",
+    "text": "The Pav Bhaji reminded me of authentic Mumbai street food. So buttery and delicious! The Masala Chai was the perfect accompaniment. FoodieFiesta never disappoints.",
+    "dish": "Pav Bhaji",
+    "verified": true
+  },
+  {
+    "id": "rev-004",
+    "name": "Priya Shukla",
+    "avatar": "/images/pic-4.jpg",
+    "rating": 5,
+    "date": "2026-04-05",
+    "text": "I'm a regular here and the quality has been consistently excellent. The Idli Sambhar is the best I've had outside South India. Love the new mocktails menu!",
+    "dish": "Idli Sambhar",
+    "verified": true
+  },
+  {
+    "id": "rev-005",
+    "name": "Amit Patel",
+    "avatar": null,
+    "rating": 4,
+    "date": "2026-04-08",
+    "text": "Ordered for a family gathering — 6 people, all loved it! The Chole Bhature was fluffy and the spice level was perfect. Great value for the price.",
+    "dish": "Chole Bhature",
+    "verified": true
+  },
+  {
+    "id": "rev-006",
+    "name": "Neha Kapoor",
+    "avatar": null,
+    "rating": 5,
+    "date": "2026-04-10",
+    "text": "The Mango Malai dessert is absolutely divine! Creamy, fresh, and not too sweet. Combined with the Masala Dosa for a perfect brunch. Highly recommend!",
+    "dish": "Mango Malai",
+    "verified": true
+  }
+]
